@@ -1,0 +1,12 @@
+{
+  "name": "ai-for-medical-receptionists-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual for medical office receptionists scheduling patients, drafting phone scripts, and writing memo templates with free AI",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
